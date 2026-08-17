@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Padayo Karst</title>
+
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Font Poppins -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <a href="#" class="logo">Padayo Karst .</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#" class="active">Beranda</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#daya-tarik">Daya Tarik</a></li>
+        <li><a href="#about-us">Galeri</a></li>
+        <li><a href="#edukasi">Edukasi</a></li>
+        <li><a href="#kegiatan">Kegiatan</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+      <div class="nav-right-group">
+        <button class="nav-btn">Masuk</button>
+        <button
+          class="mobile-menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle Menu"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- SECTION 1: HERO SLIDER -->
+    <div class="container" id="sliderContainer">
+      <div class="slide" id="slideList">
+        <div
+          class="item"
+          style="
+            background-image: url(assets/images/WhatsApp\ Image\ 2026-08-09\ at\ 00.07.14\ \(1\).jpeg);
+          "
+        >
+          <div class="content">
+            <div class="name">Switzerland</div>
+            <div class="des">
+              Nikmati keindahan pegunungan Alpine dan pemandangan alam
+              spektakuler di Swedia.
+            </div>
+            <button>See More</button>
+          </div>
+        </div>
+
+        <div
+          class="item"
+          style="
+            background-image: url(assets/images/WhatsApp\ Image\ 2026-08-09\ at\ 00.07.33.jpeg);
+          "
+        >
+          <div class="content">
+            <div class="name">Desa Wisata Padayo</div>
+            <div class="des">
+              Jelajahi keajaiban cahaya utara (Northern Lights) dan keindahan
+              hutan Finlandia.
+            </div>
+            <button>See More</button>
+          </div>
+        </div>
+
+        <div
+          class="item"
+          style="
+            background-image: url(assets/images/WhatsApp\ Image\ 2026-08-09\ at\ 00.07.31.jpeg);
+          "
+        >
+          <div class="content">
+            <div class="name">Iceland</div>
+            <div class="des">
+              Negara api dan es dengan air terjun megah serta pemandangan
+              vulkanik yang unik.
+            </div>
+            <button>See More</button>
+          </div>
+        </div>
+        <div
+          class="item"
+          style="
+            background-image: url(assets/images/WhatsApp\ Image\ 2026-08-09\ at\ 00.07.22.jpeg);
+          "
+        >
+          <div class="content">
+            <div class="name">Australia</div>
+            <div class="des">
+              Rasakan pesona pantai indah dan kehidupan alam liar yang
+              menakjubkan.
+            </div>
+            <button>See More</button>
+          </div>
+        </div>
+        <div
+          class="item"
+          style="
+            background-image: url(assets/images/WhatsApp\ Image\ 2026-08-09\ at\ 00.07.14.jpeg);
+          "
+        >
+          <div class="content">
+            <div class="name">Netherland</div>
+            <div class="des">
+              Nikmati pesona kincir angin ikonik, ladang bunga tulip, dan
+              kanal-kanal bersejarah.
+            </div>
+            <button>See More</button>
+          </div>
+        </div>
+        <div
+          class="item"
+          style="
+            background-image: url(assets/images/WhatsApp\ Image\ 2026-08-09\ at\ 00.07.18\ \(1\).jpeg);
+          "
+        >
+          <div class="content">
+            <div class="name">Ireland</div>
+            <div class="des">
+              Perbukitan hijau nan asri dan kastil-kastil bersejarah yang penuh
+              dengan legenda.
+            </div>
+            <button>See More</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="button">
+        <button class="prev" aria-label="Previous Slide">
+          <i class="fa-solid fa-arrow-left"></i>
+        </button>
+        <button class="next" aria-label="Next Slide">
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- SECTION 2: ABOUT US -->
+    <section class="about-section img-left" id="tentang">
+      <div class="about-image-container">
+        <img
+          src="assets/images/WhatsApp Image 2026-08-09 at 00.07.12.jpeg"
+          alt="TraveLand Kayaking"
+        />
+      </div>
+
+      <div id="tentang" class="about-content-container">
+        <h1 class="about-main-title scramble-text">
+          Fokus Pelayanan & <br /><span class="about-highlight"
+            >Edukasi Wisatawan</span
+          >
+        </h1>
+
+        <p class="about-description scramble-text">
+          Bagian ini dirancang untuk memberikan pengalaman pengguna (User
+          Experience) yang mengedepankan edukasi dan kemudahan transaksi,
+          selaras dengan prinsip rekreasi yang bertanggung jawab.
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SERVICES / TICKETING -->
+    <section class="about-section img-right" id="daya-tarik">
+      <div class="about-image-container">
+        <img src="assets/images/gambar_2.jpeg" alt="Layanan Petualangan" />
+      </div>
+
+      <div class="about-content-container">
+        <h1 class="about-main-title scramble-text">
+          Let’s Enjoy your
+          <br /><span class="about-highlight">Holiday</span>
+        </h1>
+
+        <p class="about-description scramble-text">
+          Sistem Reservasi Berbasis Kuota Daya Dukung (Smart Ticketing):
+          Mengadopsi prinsip SDG 12 (Konsumsi Berkelanjutan) dan SDG 15
+          (Ekosistem Darat), fitur pemesanan tiket tidak dibuat tak terbatas.
+          Website akan menampilkan sisa kuota kunjungan harian secara real-time.
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 4: MAP SECTION -->
+    <section class="about-section img-left" id="about-us">
+      <div class="about-image-container">
+        <img
+          src="assets/images/WhatsApp Image 2026-08-09 at 00.07.22.jpeg"
+          alt="Peta Lokasi Padayo Karst"
+        />
+      </div>
+
+      <div class="about-content-container">
+        <h1 class="about-main-title scramble-text">
+          peta digital objek wisata dengan
+          <br /><span class="about-highlight">titik lokasi wisata</span>
+        </h1>
+
+        <p class="about-description scramble-text">
+          Peta Spasial Ekowisata Interaktif (Integrasi GIS): Mengakomodasi SDG
+          11 (Permukiman Berkelanjutan), fitur ini menampilkan peta kawasan
+          Padayo yang dibangun dari data GIS. Wisatawan dapat secara interaktif
+          melihat poligon zonasi kawasan.
+        </p>
+
+        <button
+          class="btn-read-more"
+          onclick="window.location.href = 'https://projectuni.vercel.app/'"
+        >
+          Buka Peta Interaktif
+        </button>
+      </div>
+    </section>
+
+    <!-- SECTION 5: CONSERVATION & PRE ORDER INFO -->
+    <section class="about-section img-right" id="edukasi">
+      <div class="about-image-container">
+        <img
+          src="assets/images/WhatsApp Image 2026-08-09 at 00.07.31.jpeg"
+          alt="Konservasi Lingkungan"
+        />
+      </div>
+
+      <div class="about-content-container">
+        <h1 class="about-main-title scramble-text">
+          pre order coffee
+          <span class="about-highlight">/jenis produk yang dijual</span>
+        </h1>
+
+        <p class="about-description scramble-text">
+          Kami bekerja sama dengan komunitas lokal dan ahli geologi untuk
+          memastikan bahwa setiap aktivitas wisata memberikan dampak positif
+          terhadap ekosistem lokal dan kesejahteraan masyarakat sekitar.
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 6: KATALOG PRE-ORDER SCROLL HORIZONTAL (LAPTOP & MOBILE SUPPORT) -->
+    <section class="preorder-products-section">
+      <div class="preorder-header">
+        <div class="preorder-title-container">
+          <h2>Produk & Kopi <span class="about-highlight">Pre-Order</span></h2>
+        </div>
+        <!-- Tombol Navigasi Panah Laptop/PC -->
+        <div class="preorder-nav-btns">
+          <button
+            class="scroll-nav-btn"
+            id="scrollLeftBtn"
+            aria-label="Scroll Left"
+          >
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+          <button
+            class="scroll-nav-btn"
+            id="scrollRightBtn"
+            aria-label="Scroll Right"
+          >
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="horizontal-scroll-wrapper" id="productScrollContainer">
+        <!-- Card 1 -->
+        <div class="product-card">
+          <img
+            src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80"
+            alt="Kopi Arabika Karst"
+            class="product-img"
+          />
+          <div class="product-info">
+            <div class="product-name">Kopi Arabika Karst</div>
+            <div class="product-desc">
+              Biji kopi arabika pilihan dari perkebunan lereng karst Padayo
+              dengan rasa yang khas.
+            </div>
+            <div class="product-bottom">
+              <span class="product-price">Rp 45.000</span>
+              <button class="btn-order-item">
+                <i class="fa-solid fa-bag-shopping"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="product-card">
+          <img
+            src="https://images.unsplash.com/photo-1559496417-e7f25cb247f3?auto=format&fit=crop&w=600&q=80"
+            alt="Robusta Padayo Blend"
+            class="product-img"
+          />
+          <div class="product-info">
+            <div class="product-name">Robusta Special</div>
+            <div class="product-desc">
+              Aroma mantap dengan karakter bold, sangat cocok untuk penikmat
+              kopi hitam tebal.
+            </div>
+            <div class="product-bottom">
+              <span class="product-price">Rp 35.000</span>
+              <button class="btn-order-item">
+                <i class="fa-solid fa-bag-shopping"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="product-card">
+          <img
+            src="https://images.unsplash.com/photo-1517256064527-09c73fc73e38?auto=format&fit=crop&w=600&q=80"
+            alt="Cold Brew Karst"
+            class="product-img"
+          />
+          <div class="product-info">
+            <div class="product-name">Cold Brew Bottle</div>
+            <div class="product-desc">
+              Seduhan dingin 12 jam, memberikan rasa segar manis alami tanpa
+              gula tambahan.
+            </div>
+            <div class="product-bottom">
+              <span class="product-price">Rp 28.000</span>
+              <button class="btn-order-item">
+                <i class="fa-solid fa-bag-shopping"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="product-card">
+          <img
+            src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=600&q=80"
+            alt="Merchandise Tumbler"
+            class="product-img"
+          />
+          <div class="product-info">
+            <div class="product-name">Eco Tumbler Karst</div>
+            <div class="product-desc">
+              Tumbler ramah lingkungan edisi khusus Padayo Karst untuk mendukung
+              kurangi plastik.
+            </div>
+            <div class="product-bottom">
+              <span class="product-price">Rp 120.000</span>
+              <button class="btn-order-item">
+                <i class="fa-solid fa-bag-shopping"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="product-card">
+          <img
+            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80"
+            alt="Drip Bag Coffee"
+            class="product-img"
+          />
+          <div class="product-info">
+            <div class="product-name">Drip Bag Coffee Pack</div>
+            <div class="product-desc">
+              Kepraktisan menyeduh kopi berkualitas tinggi kapan saja saat
+              berkemah atau traveling.
+            </div>
+            <div class="product-bottom">
+              <span class="product-price">Rp 50.000</span>
+              <button class="btn-order-item">
+                <i class="fa-solid fa-bag-shopping"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <img
+            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80"
+            alt="Drip Bag Coffee"
+            class="product-img"
+          />
+          <div class="product-info">
+            <div class="product-name">Drip Bag Coffee Pack</div>
+            <div class="product-desc">
+              Kepraktisan menyeduh kopi berkualitas tinggi kapan saja saat
+              berkemah atau traveling.
+            </div>
+            <div class="product-bottom">
+              <span class="product-price">Rp 50.000</span>
+              <button class="btn-order-item">
+                <i class="fa-solid fa-bag-shopping"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- section 7 -->
+    <section class="about-section img-left" id="kegiatan">
+      <div class="about-image-container">
+        <img
+          src="assets/images/WhatsApp Image 2026-08-09 at 00.07.12 (2).jpeg"
+          alt="Peta Lokasi Padayo Karst"
+        />
+      </div>
+
+      <div class="about-content-container">
+        <h1 class="about-main-title scramble-text">
+          Halaman Ensiklopedia
+          <br /><span class="about-highlight">Karst Edukatif</span>
+        </h1>
+
+        <p class="about-description scramble-text">
+          Modul Edukasi Karst & Ensiklopedia Flora-Fauna (Troglobitik):
+          Menyediakan virtual tour atau ensiklopedia mini yang menjelaskan nilai
+          penting hidrologis karst bagi ketersediaan air tanah (SDG 6) dan
+          informasi mengenai koloni kelelawar serta biota gua lainnya. Fitur ini
+          menjadi syarat edukasi pra-kunjungan bagi wisatawan.
+        </p>
+      </div>
+    </section>
+
+    <!-- footer -->
+
+    <!-- FOOTER PADAYO KARST -->
+    <footer class="site-footer">
+      <div class="footer-container">
+        <!-- Kolom 1: Profil Singkat -->
+        <div class="footer-col brand-col">
+          <h3 class="footer-logo">PADAYO KARST<span>.</span></h3>
+          <p class="footer-desc">
+            Kawasan eduwisata dan konservasi alam goa karst Padayo di Kota
+            Padang, Sumatera Barat.
+          </p>
+        </div>
+
+        <!-- Kolom 2: Navigasi Cepat -->
+        <div class="footer-col links-col">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#daya-tarik">Daya Tarik</a></li>
+            <li><a href="#galeri">Galeri</a></li>
+            <li><a href="#edukasi">Edukasi</a></li>
+            <li><a href="#kegiatan">Kegiatan</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+          </ul>
+        </div>
+
+        <!-- Kolom 3: Informasi Kontak & Alamat -->
+        <div class="footer-col address-col">
+          <h4>Lokasi & Kontak</h4>
+          <p>
+            <strong>Alamat:</strong><br />
+            3F3R+2J3, Indarung, Kec. Lubuk Kilangan, Kota Padang, Sumatera Barat
+            25168
+          </p>
+          <p>
+            <strong>Email:</strong> info@padayokarst.com<br />
+            <strong>Telepon:</strong> +62 812-3456-7890
+          </p>
+        </div>
+
+        <!-- Kolom 4: Google Maps Embed -->
+        <div class="footer-col map-col">
+          <h4>Peta Lokasi</h4>
+          <div class="map-responsive">
+            <iframe
+              src="https://maps.google.com/maps?q=-0.956639,100.462333&hl=id&z=15&output=embed"
+              width="100%"
+              height="160"
+              style="border: 0; border-radius: 8px"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            >
+            </iframe>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright / Bottom Footer -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 Padayo Karst. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- CDN Anime.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
